@@ -2,7 +2,7 @@
 
 ## ABOUT 
 
- This project aims at creating an educational tool for learners and engineering enthusiasts to enable them to learn more about smart motors. 
+     This project aims at creating an educational tool for learners and engineering enthusiasts to enable them to learn more about smart motors. 
  The term “smart motors” coined in this wiki and explained further down is used to describe a hardware component consisting of a sensor or 
  multiple sensors that act as input as well as an output (in this project we used a 180 degree servo motor, but this could also be some 
  other sensor or output component). The goal is to map input readings from the sensor against motor position readings (in degrees) as a way 
@@ -18,7 +18,7 @@
  The following sections will explain the underlying technologies behind the smart motor. Code for this project can be found in the <> Code 
  section of this repository. 
 ***
-## MQTT 
+ 
 
 ## VUFORIA ENGINE & UNITY
 
