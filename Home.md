@@ -20,9 +20,3 @@
 ***
  
 
-## VUFORIA ENGINE & UNITY
-
-## RESULTS 
-
-## PROGRESS 
-
