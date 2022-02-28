@@ -1,5 +1,6 @@
 
-![IMG_0877](https://user-images.githubusercontent.com/59946287/155976832-6cc28c44-bb4b-4118-8e43-9f32936dd339.PNG)
+![IMG_0878](https://user-images.githubusercontent.com/59946287/155977121-670e1930-8526-482d-aedb-6df76aca4496.jpg)
+
 <br>The application has the following functionalites so far 
 - connect to a smart motor using a thing mark 
 - ability to link up with the emqx broker for mqtt bi-directional communication
