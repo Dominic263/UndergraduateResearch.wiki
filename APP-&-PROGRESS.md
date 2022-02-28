@@ -1,4 +1,6 @@
-The application has the following functionalites so far 
+
+![IMG_0877](https://user-images.githubusercontent.com/59946287/155976832-6cc28c44-bb4b-4118-8e43-9f32936dd339.PNG)
+<br>The application has the following functionalites so far 
 - connect to a smart motor using a thing mark 
 - ability to link up with the emqx broker for mqtt bi-directional communication
 - ability to train the motor by sending information to and from the smart motor 
